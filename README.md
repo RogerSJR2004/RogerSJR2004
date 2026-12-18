@@ -8,7 +8,7 @@ Building digital products, exploring new ideas, and turning real-world problems 
 Less hype. More fundamentals.
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/rogersamuel17/">
+  <a href="https://www.linkedin.com/in/byroger/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://github.com/RogerSJR2004">
