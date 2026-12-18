@@ -1,7 +1,7 @@
 
 # Roger Samuel
 
-**Product Engineer | Startup Builder **
+**Product Engineer | Startup Builder**
 
 Building digital products, exploring new ideas, and turning real-world problems into working solutions.
 
